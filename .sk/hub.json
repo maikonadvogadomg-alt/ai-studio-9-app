@@ -1,0 +1,17 @@
+{
+  "titulo": "ai-studio (9)",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "index.html",
+      "nome": "AI Studio PC",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon-192.png"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "escuro",
+  "links": []
+}

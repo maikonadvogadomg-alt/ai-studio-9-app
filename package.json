@@ -1,0 +1,51 @@
+{
+  "name": "ai-studio-9",
+  "version": "1.0.0",
+  "description": "ai-studio (9)",
+  "author": "Maikon",
+  "private": true,
+  "main": "electron/main.cjs",
+  "portaDoPrograma": 7911,
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.maikonadvogadomgalt.aistudio9.pc",
+    "productName": "ai-studio (9)",
+    "executableName": "ai-studio-9",
+    "directories": {
+      "output": "release"
+    },
+    "asar": false,
+    "files": [
+      "**/*",
+      "!android/**",
+      "!.github/**",
+      "!release/**",
+      "!exe/**",
+      "!node_modules/.cache/**",
+      "!*.zip",
+      "!.sk/**",
+      "!apk.config.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icons/icon-512.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ai-studio (9)",
+      "artifactName": "ai-studio-9-Instalar.exe"
+    },
+    "portable": {
+      "artifactName": "ai-studio-9-sem-instalar.exe"
+    }
+  }
+}
